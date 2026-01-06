@@ -1,0 +1,13 @@
+[project]
+name = "robottraining"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipython>=9.8.0",
+    "matplotlib>=3.10.8",
+    "numpy<2",
+    "torch==2.2.2",
+    "torchvision",
+]
