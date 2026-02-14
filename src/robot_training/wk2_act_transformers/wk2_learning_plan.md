@@ -28,7 +28,10 @@
     *   Paper: *Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware* (Tony Zhao)
     *   Code: Search "ALOHA mobile github"
 
-### Step 3: Diffusion Policy (选修)
+### Step 3: Diffusion Policy (The New Standard)
 *   **概念 (Concept):** 像生成图片一样生成动作。
-*   **行动 (Action):** 只要理解原理即可：把动作看作是从噪音中逐步“去噪”出来的轨迹。
-*   **地位:** 这是目前最 SOTA (State of the Art) 的方法，通常比 ACT 更强，但计算开销也更大。
+*   **学习资料 (Learning Material):**
+    *   **核心原理 (First Principles):** 阅读 [First Principles of Diffusion](./difusion/1_diffusion_intuition.md)。
+    *   **动手实现 (Implementation):** 运行 `python difusion/minimal_diffusion.py` 来亲自体验如何从噪音中“雕刻”出数据。
+*   **Action:** 运行代码，观察 `diffusion_result.png`，理解为什么"去噪"比"直接预测"更适合多模态任务。
+*   **地位:** 这是目前最 SOTA (State of the Art) 的方法，比 ACT 更鲁棒。
